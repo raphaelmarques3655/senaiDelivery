@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Laravel\Prompts\Prompt;
 
 class DatabaseSeeder extends Seeder
 {
@@ -18,7 +19,8 @@ class DatabaseSeeder extends Seeder
         $this->call(
             [
                 UsuarioSeeder::class,
-                CategoriaSeeder::class
+                CategoriaSeeder::class,
+                ProdutoSeeder::class
             ]
         );  
     }
