@@ -4,7 +4,6 @@ namespace Database\Seeders;
 
 use App\Models\Categoria;
 use App\Models\Produto;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
 
 class ProdutoSeeder extends Seeder
@@ -26,7 +25,7 @@ class ProdutoSeeder extends Seeder
                 ['nome' => 'Batata Frita', 'descricao' => 'Porção de Batata frita',
                  'preco' => 22.90, 'destaque' => false],
                 ['nome' => 'Calabresa Acebolada', 'descricao' => 'Calabresa fatiada 
-                com ceola', 'preco' => 14.90, 'destaque' => false],
+                com ceola', 'preco' => 14.90, 'destaque' => true],
 
              ],
 

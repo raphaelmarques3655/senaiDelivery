@@ -20,14 +20,16 @@ class UsuarioSeeder extends Seeder
                 'telefone' => '999999999',
                 'password' => 'password',
                 'tipo' => User::TIPO_ADMIN
-            ],
-            [
+            ]);
+
+            User::create([
+
                 'nome' => 'Cliente',
                 'email' => 'cliente@lanchonete.com',
                 'telefone' => '199999999',
                 'password' => 'password',
-                'tipo' => User::TIPO_CLIENTE   
-            ]
-        );
+                'tipo' => User::TIPO_CLIENTE
+                
+                ]);
     }
 }
